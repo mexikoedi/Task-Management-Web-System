@@ -87,9 +87,9 @@ Und hier kann man den Hauptbereich mit dem Projektboard, nach der erfolgreichen 
 | **@ng-icons/core**| 36.1.0|
 | **@ng-select/ng-select**| 24.2.1|
 | **@stomp/stompjs**| 7.5.0|
-| **ngxsmk-datepicker**| 3.0.7|
+| **ngxsmk-datepicker**| 3.0.8|
 | **rxjs**| 7.8.2|
-| **sweetalert2**| 11.26.25|
+| **sweetalert2**| 11.26.26|
 | **tslib**| 2.9.1|
 
 | Komponente (Dev)| Version|
@@ -100,7 +100,7 @@ Und hier kann man den Hauptbereich mit dem Projektboard, nach der erfolgreichen 
 | **@angular/compiler-cli**| 22.3.0|
 | **@eslint/js**| 10.0.1|
 | **@playwright/test**| 1.65.1|
-| **@soroush.tech/playwright-coverage**| 3.1.2|
+| **@soroush.tech/playwright-coverage**| 3.1.3|
 | **@vitest/coverage-v8**| 5.1.1|
 | **@vitest/ui**| 5.1.1|
 | **angular-eslint**| 22.8.0|
@@ -108,7 +108,7 @@ Und hier kann man den Hauptbereich mit dem Projektboard, nach der erfolgreichen 
 | **eslint-config-prettier**| 10.1.8|
 | **eslint-plugin-prettier**| 5.5.7|
 | **happy-dom**| 21.0.4|
-| **monocart-coverage-reports**| 3.2.1|
+| **monocart-coverage-reports**| 3.3.0|
 | **prettier**| 3.10.1|
 | **stylelint**| 18.1.0|
 | **stylelint-config-standard**| 41.1.0|
