@@ -216,8 +216,8 @@ importers:
         specifier: ^7.5.0
         version: 7.5.0
       ngxsmk-datepicker:
-        specifier: ^3.0.7
-        version: 3.0.7(58ee65be5b1ed610da72a588b84298e3)
+        specifier: ^3.0.8
+        version: 3.0.8(58ee65be5b1ed610da72a588b84298e3)
       rxjs:
         specifier: ^7.8.2
         version: 7.8.2
@@ -2647,8 +2647,8 @@ packages:
   natural-compare@1.4.0:
     resolution: {integrity: sha512-OWND8ei3VtNC9h7V60qff3SVobHr996CTwgxubgyQYEpg290h9J0buyECNNJexkFm5sOajh5G116RYA1c8ZMSw==}
 
-  ngxsmk-datepicker@3.0.7:
-    resolution: {integrity: sha512-h19rFKMeP/K0B1GdTdB0mm6cRGfsHgfedl137HlhXmbqFmROGawEaW2NOHQubaV6Ph3n3xxzkB6m84VXD/54KQ==}
+  ngxsmk-datepicker@3.0.8:
+    resolution: {integrity: sha512-3vxf+uTEYh/rt9ZG+k8rSLRXYknCPykizQ3FfFGe9b1kY6ZbdceTxZQULIDng84cBI53oA8mX4F+B9GN9hebpw==}
     engines: {node: '>=20.19.0 || >=22.12.0', npm: '>=10.0.0'}
     peerDependencies:
       '@angular/cdk': '*'
@@ -5446,7 +5446,7 @@ snapshots:
 
   natural-compare@1.4.0: {}
 
-  ngxsmk-datepicker@3.0.7(58ee65be5b1ed610da72a588b84298e3):
+  ngxsmk-datepicker@3.0.8(58ee65be5b1ed610da72a588b84298e3):
     dependencies:
       '@angular/common': 22.3.0(@angular/core@22.3.0(@angular/compiler@22.3.0)(rxjs@7.8.2))(rxjs@7.8.2)
       '@angular/core': 22.3.0(@angular/compiler@22.3.0)(rxjs@7.8.2)
