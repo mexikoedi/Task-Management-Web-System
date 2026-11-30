@@ -247,8 +247,8 @@ importers:
         specifier: ^1.65.1
         version: 1.65.1
       '@soroush.tech/playwright-coverage':
-        specifier: ^3.1.2
-        version: 3.1.2(@playwright/test@1.65.1)(monocart-coverage-reports@3.2.1)
+        specifier: ^3.1.3
+        version: 3.1.3(@playwright/test@1.65.1)(monocart-coverage-reports@3.2.1)
       '@vitest/coverage-v8':
         specifier: ^5.1.1
         version: 5.1.1(vitest@5.1.1)
@@ -1712,8 +1712,8 @@ packages:
     resolution: {integrity: sha512-tlqY9xq5ukxTUZBmoOp+m61cqwQD5pHJtFY3Mn8CA8ps6yghLH/Hw8UPdqg4OLmFW3IFlcXnQNmo/dh8HzXYIQ==}
     engines: {node: '>=18'}
 
-  '@soroush.tech/playwright-coverage@3.1.2':
-    resolution: {integrity: sha512-iGjIJepZWbMk+LT8X+jPE9yxHoyJoNWCW8HExqIP+UYo0emyVx2SX0QoVT+rOtxFG5NgQ6T0HRl/YAfpTKwSnA==}
+  '@soroush.tech/playwright-coverage@3.1.3':
+    resolution: {integrity: sha512-MV3NN9hLw27nstBSh7YZGvY4GYNB+CVxMhJMTrbvj3d15EKBsWJaQ6cYy4QkW74ebLErUWy0xBJs7bGYANOw4w==}
     peerDependencies:
       '@playwright/test': ^1.62.1
       monocart-coverage-reports: ^2.12.12
@@ -4495,7 +4495,7 @@ snapshots:
 
   '@sindresorhus/merge-streams@4.0.0': {}
 
-  '@soroush.tech/playwright-coverage@3.1.2(@playwright/test@1.65.1)(monocart-coverage-reports@3.2.1)':
+  '@soroush.tech/playwright-coverage@3.1.3(@playwright/test@1.65.1)(monocart-coverage-reports@3.2.1)':
     dependencies:
       '@playwright/test': 1.65.1
       monocart-coverage-reports: 3.2.1
