@@ -40,7 +40,7 @@
     "@stomp/stompjs": "^7.5.0",
     "ngxsmk-datepicker": "^3.0.7",
     "rxjs": "^7.8.2",
-    "sweetalert2": "^11.26.25",
+    "sweetalert2": "^11.26.26",
     "tslib": "^2.9.1"
   },
   "devDependencies": {
