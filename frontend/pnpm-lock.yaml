@@ -248,7 +248,7 @@ importers:
         version: 1.65.1
       '@soroush.tech/playwright-coverage':
         specifier: ^3.1.3
-        version: 3.1.3(@playwright/test@1.65.1)(monocart-coverage-reports@3.3.0)
+        version: 3.1.3(@playwright/test@1.65.1)(monocart-coverage-reports@3.3.1)
       '@vitest/coverage-v8':
         specifier: ^5.1.1
         version: 5.1.1(vitest@5.1.1)
@@ -271,8 +271,8 @@ importers:
         specifier: ^21.0.4
         version: 21.0.4
       monocart-coverage-reports:
-        specifier: ^3.3.0
-        version: 3.3.0
+        specifier: ^3.3.1
+        version: 3.3.1
       prettier:
         specifier: ^3.10.1
         version: 3.10.1
@@ -2613,8 +2613,8 @@ packages:
     resolution: {integrity: sha512-KCFkfyjqerNlSstjlhIGNXIKZGA/6O4V4RlhZ+Dsr621SPPw0mzlypE9D9ZOoPiVefHID+j7/XuMMlqfD/F60Q==}
     engines: {node: 20 || >=22}
 
-  monocart-coverage-reports@3.3.0:
-    resolution: {integrity: sha512-6w4M1+W/VL/Zf84EoHO8hfZ7zAjQnux+GWI4eolUF8HA9L5+EPdAMv3itNVGjugJqpb/pO70AIQx4NHtlQMI7g==}
+  monocart-coverage-reports@3.3.1:
+    resolution: {integrity: sha512-olkC62pK7wWX/Ygd1Ls5pZiBo0DxObmdfkE1NWN83eeDbWjIryViG4C6wPFkWCXhjewbLoD2L72r0hrzLNJeCQ==}
     engines: {node: '>=22.18.0'}
     hasBin: true
 
@@ -4495,10 +4495,10 @@ snapshots:
 
   '@sindresorhus/merge-streams@4.0.0': {}
 
-  '@soroush.tech/playwright-coverage@3.1.3(@playwright/test@1.65.1)(monocart-coverage-reports@3.3.0)':
+  '@soroush.tech/playwright-coverage@3.1.3(@playwright/test@1.65.1)(monocart-coverage-reports@3.3.1)':
     dependencies:
       '@playwright/test': 1.65.1
-      monocart-coverage-reports: 3.3.0
+      monocart-coverage-reports: 3.3.1
       picomatch: 4.0.7
 
   '@standard-schema/spec@1.1.0': {}
@@ -5394,7 +5394,7 @@ snapshots:
       '@isaacs/nonrecursive-glob-match': 1.1.0
       brace-expansion: 5.1.0
 
-  monocart-coverage-reports@3.3.0:
+  monocart-coverage-reports@3.3.1:
     dependencies:
       '@jridgewell/sourcemap-codec': 1.6.0
       acorn: 8.19.0
