@@ -210,8 +210,8 @@ importers:
         specifier: ^36.1.0
         version: 36.1.0(@angular-devkit/schematics@22.3.0(chokidar@6.0.0))(@angular/common@22.3.0(@angular/core@22.3.0(@angular/compiler@22.3.0)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.3.0(@angular/compiler@22.3.0)(rxjs@7.8.2))(@schematics/angular@22.3.0(chokidar@6.0.0))(rxjs@7.8.2)
       '@ng-select/ng-select':
-        specifier: ^24.2.1
-        version: 24.2.1(df4fc32d2842da10040256f86d4b4a69)
+        specifier: ^24.2.3
+        version: 24.2.3(df4fc32d2842da10040256f86d4b4a69)
       '@stomp/stompjs':
         specifier: ^7.5.0
         version: 7.5.0
@@ -1258,8 +1258,8 @@ packages:
       '@schematics/angular': '>=22.0.0'
       rxjs: ^6.5.3 || ^7.4.0
 
-  '@ng-select/ng-select@24.2.1':
-    resolution: {integrity: sha512-eMXGIgFQMHuUrR2jwNeUtiwcW+KvjGyPoq5p1iomDwIm0DXvm2rWi2i2E8aXdG6tU24FKIqiGJNXjFQCpS3YBQ==}
+  '@ng-select/ng-select@24.2.3':
+    resolution: {integrity: sha512-6+K25gDhGLikYRRvyW2S27DIeB89keaFVnYGhtL16TCy4/1021Pg/yosnlyd3vIUEXMQ5fGWPK5Bs53X90q8GA==}
     engines: {node: ^22.12.0 || ^24.0.0 || ^26.0.0}
     peerDependencies:
       '@angular/cdk': ^22.0.0
@@ -4233,7 +4233,7 @@ snapshots:
       rxjs: 7.8.2
       tslib: 2.9.1
 
-  '@ng-select/ng-select@24.2.1(df4fc32d2842da10040256f86d4b4a69)':
+  '@ng-select/ng-select@24.2.3(df4fc32d2842da10040256f86d4b4a69)':
     dependencies:
       '@angular/cdk': 22.3.0(@angular/common@22.3.0(@angular/core@22.3.0(@angular/compiler@22.3.0)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.3.0(@angular/compiler@22.3.0)(rxjs@7.8.2))(@angular/forms@22.3.0(@angular/common@22.3.0(@angular/core@22.3.0(@angular/compiler@22.3.0)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.3.0(@angular/compiler@22.3.0)(rxjs@7.8.2))(@angular/platform-browser@22.3.0(@angular/common@22.3.0(@angular/core@22.3.0(@angular/compiler@22.3.0)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.3.0(@angular/compiler@22.3.0)(rxjs@7.8.2)))(rxjs@7.8.2))(@angular/platform-browser@22.3.0(@angular/common@22.3.0(@angular/core@22.3.0(@angular/compiler@22.3.0)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.3.0(@angular/compiler@22.3.0)(rxjs@7.8.2)))(rxjs@7.8.2)
       '@angular/common': 22.3.0(@angular/core@22.3.0(@angular/compiler@22.3.0)(rxjs@7.8.2))(rxjs@7.8.2)
