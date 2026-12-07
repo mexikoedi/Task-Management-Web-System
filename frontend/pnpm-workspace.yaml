@@ -6,5 +6,4 @@ allowBuilds:
   esbuild: true
   lmdb: true
   msgpackr-extract: true
-  playwright-coverage-reporter: true
 minimumReleaseAge: 0
