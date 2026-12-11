@@ -114,7 +114,7 @@ Und hier kann man den Hauptbereich mit dem Projektboard, nach der erfolgreichen 
 | **stylelint-config-standard**| 41.1.0|
 | **stylelint-prettier**| 5.1.0|
 | **typescript**| 6.0.3|
-| **typescript-eslint**| 8.74.0|
+| **typescript-eslint**| 8.75.0|
 | **vitest**| 5.1.2|
 
 ### Zusätzliche Tools
