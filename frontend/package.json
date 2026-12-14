@@ -55,7 +55,7 @@
     "@vitest/ui": "^5.1.2",
     "angular-eslint": "^22.8.0",
     "eslint": "^10.16.0",
-    "eslint-config-prettier": "^10.1.9",
+    "eslint-config-prettier": "^10.2.0",
     "eslint-plugin-prettier": "^5.5.7",
     "happy-dom": "^21.0.4",
     "monocart-coverage-reports": "^3.3.1",
