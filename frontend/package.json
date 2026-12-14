@@ -32,7 +32,7 @@
     "@angular/compiler": "^22.3.2",
     "@angular/core": "^22.3.2",
     "@angular/forms": "^22.3.2",
-    "@angular/platform-browser": "^22.3.2",
+    "@angular/platform-browser": "^22.3.3",
     "@angular/router": "^22.3.2",
     "@ng-icons/bootstrap-icons": "^36.2.0",
     "@ng-icons/core": "^36.2.0",
