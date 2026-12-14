@@ -53,7 +53,7 @@ Und hier kann man den Hauptbereich mit dem Projektboard, nach der erfolgreichen 
 ### Backend
 | Komponente| Version|
 |:--------------------------------------|:---------|
-| **Gradle**| 9.9.3|
+| **Gradle**| 9.9.4|
 | **Java**| 27.0.1.1|
 | **Spring Boot**| 4.2.0|
 | **Dependency Management Plugin**| 1.1.7|
@@ -75,46 +75,46 @@ Und hier kann man den Hauptbereich mit dem Projektboard, nach der erfolgreichen 
 ### Frontend
 | Komponente (Normal)| Version|
 |:--------------------------------------|:---------|
-| **Node.js**| 26.14.0|
-| **pnpm**| 12.26.0|
-| **@angular/common**| 22.3.2|
-| **@angular/compiler**| 22.3.2|
-| **@angular/core**| 22.3.2|
-| **@angular/forms**| 22.3.2|
-| **@angular/platform-browser**| 22.3.2|
-| **@angular/router**| 22.3.2|
+| **Node.js**| 26.15.0|
+| **pnpm**| 12.29.0|
+| **@angular/common**| 22.3.3|
+| **@angular/compiler**| 22.3.3|
+| **@angular/core**| 22.3.3|
+| **@angular/forms**| 22.3.3|
+| **@angular/platform-browser**| 22.3.3|
+| **@angular/router**| 22.3.3|
 | **@ng-icons/bootstrap-icons**| 36.2.0|
 | **@ng-icons/core**| 36.2.0|
 | **@ng-select/ng-select**| 24.2.3|
 | **@stomp/stompjs**| 7.5.0|
-| **ngxsmk-datepicker**| 3.0.8|
+| **ngxsmk-datepicker**| 3.0.9|
 | **rxjs**| 7.8.2|
-| **sweetalert2**| 11.26.26|
+| **sweetalert2**| 11.26.27|
 | **tslib**| 2.9.1|
 
 | Komponente (Dev)| Version|
 |:--------------------------------------|:--------|
 | **@angular-eslint/builder**| 22.8.0|
-| **@angular/build**| 22.3.0|
-| **@angular/cli**| 22.3.0|
-| **@angular/compiler-cli**| 22.3.2|
+| **@angular/build**| 22.3.1|
+| **@angular/cli**| 22.3.1|
+| **@angular/compiler-cli**| 22.3.3|
 | **@eslint/js**| 10.0.1|
-| **@playwright/test**| 1.65.2|
+| **@playwright/test**| 1.66.0|
 | **@soroush.tech/playwright-coverage**| 3.1.3|
 | **@vitest/coverage-v8**| 5.1.2|
 | **@vitest/ui**| 5.1.2|
 | **angular-eslint**| 22.8.0|
-| **eslint**| 10.16.0|
-| **eslint-config-prettier**| 10.1.9|
+| **eslint**| 10.17.0|
+| **eslint-config-prettier**| 10.2.0|
 | **eslint-plugin-prettier**| 5.5.7|
 | **happy-dom**| 21.0.4|
 | **monocart-coverage-reports**| 3.3.1|
-| **prettier**| 3.10.2|
+| **prettier**| 3.10.3|
 | **stylelint**| 18.2.0|
 | **stylelint-config-standard**| 41.1.0|
 | **stylelint-prettier**| 5.1.0|
 | **typescript**| 6.0.3|
-| **typescript-eslint**| 8.75.0|
+| **typescript-eslint**| 8.76.0|
 | **vitest**| 5.1.2|
 
 ### Zusätzliche Tools
@@ -126,13 +126,15 @@ Und hier kann man den Hauptbereich mit dem Projektboard, nach der erfolgreichen 
 ---
 
 ## Voraussetzungen
+Es wird empfohlen, die neueste Version von Java, Node.js und pnpm zu verwenden. <br>
+Dieses Projekt wurde nur mit den neuesten Versionen getestet, ältere Versionen können aber unter Umständen auch funktionieren. <br>
 Stelle sicher, dass folgende Software installiert ist:
 ```
 IntelliJ IDEA (oder andere IDE für Java und Angular)
 Mailpit (für E-Mail-Testing)
 Java 27.0.1.1 oder höher
-Node.js 26.14.0 oder höher
-pnpm 12.26.0 oder höher
+Node.js 26.15.0 oder höher
+pnpm 12.29.0 oder höher
 ```
 
 Installation überprüfen:
