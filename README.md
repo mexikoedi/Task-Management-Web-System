@@ -89,7 +89,7 @@ Und hier kann man den Hauptbereich mit dem Projektboard, nach der erfolgreichen 
 | **@stomp/stompjs**| 7.5.0|
 | **ngxsmk-datepicker**| 3.0.9|
 | **rxjs**| 7.8.2|
-| **sweetalert2**| 11.26.27|
+| **sweetalert2**| 11.26.28|
 | **tslib**| 2.9.1|
 
 | Komponente (Dev)| Version|
