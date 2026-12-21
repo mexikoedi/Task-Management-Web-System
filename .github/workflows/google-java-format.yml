@@ -17,11 +17,13 @@ jobs:
 
     steps:
       - uses: actions/checkout@v7.0.1
+
       - name: Set up JDK 27
         uses: actions/setup-java@v6.3.0
         with:
           distribution: temurin
           java-version: "27"
+
       - uses: axel-op/googlejavaformat-action@v4
         with:
           files-excluded: "**/module-info.java"
