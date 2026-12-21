@@ -32,11 +32,10 @@ jobs:
       - name: Set up JDK 27
         uses: actions/setup-java@v6.3.0
         with:
-          distribution: 'temurin'
-          java-version: 27
-      - name: Make gradlew executable
-        working-directory: ./backend
-        run: chmod +x gradlew
+          distribution: temurin
+          java-version: "27"
+      - name: Set up Gradle
+        uses: gradle/actions/setup-gradle@v6.5.0
       - name: Build and Test
         working-directory: ./backend
         run: ./gradlew build
