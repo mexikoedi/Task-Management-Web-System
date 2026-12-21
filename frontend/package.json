@@ -33,7 +33,7 @@
     "@angular/core": "^22.3.3",
     "@angular/forms": "^22.3.3",
     "@angular/platform-browser": "^22.3.3",
-    "@angular/router": "^22.3.3",
+    "@angular/router": "^22.3.4",
     "@ng-icons/bootstrap-icons": "^36.2.0",
     "@ng-icons/core": "^36.2.0",
     "@ng-select/ng-select": "^24.2.3",
