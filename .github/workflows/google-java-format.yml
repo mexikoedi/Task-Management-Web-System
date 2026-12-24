@@ -24,7 +24,7 @@ jobs:
           distribution: temurin
           java-version: "27"
 
-      - uses: axel-op/googlejavaformat-action@v4
+      - uses: axel-op/googlejavaformat-action@v4.0.0
         with:
           files-excluded: "**/module-info.java"
           github-token: ${{ secrets.GITHUB_TOKEN }}

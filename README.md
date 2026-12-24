@@ -63,7 +63,7 @@ Und hier kann man den Hauptbereich mit dem Projektboard, nach der erfolgreichen 
 | **Spring Starter WebSocket**| 4.2.1|
 | **Spring Starter Data JPA**| 4.2.1|
 | **Spring H2console**| 4.2.1|
-| **H2 Database Engine**| 2.5.252|
+| **H2 Database Engine**| 2.6.260|
 | **Spring Starter Validation**| 4.2.1|
 | **Spring Starter Mail**| 4.2.1|
 | **Spring Starter Security**| 4.2.1|
@@ -85,16 +85,16 @@ Und hier kann man den Hauptbereich mit dem Projektboard, nach der erfolgreichen 
 | **@angular/router**| 22.3.4|
 | **@ng-icons/bootstrap-icons**| 36.2.1|
 | **@ng-icons/core**| 36.2.1|
-| **@ng-select/ng-select**| 24.2.3|
+| **@ng-select/ng-select**| 24.2.5|
 | **@stomp/stompjs**| 7.5.0|
 | **ngxsmk-datepicker**| 3.0.9|
 | **rxjs**| 7.8.2|
-| **sweetalert2**| 11.26.28|
+| **sweetalert2**| 11.26.29|
 | **tslib**| 2.9.1|
 
 | Komponente (Dev)| Version|
 |:--------------------------------------|:--------|
-| **@angular-eslint/builder**| 22.8.0|
+| **@angular-eslint/builder**| 22.9.0|
 | **@angular/build**| 22.3.2|
 | **@angular/cli**| 22.3.2|
 | **@angular/compiler-cli**| 22.3.4|
@@ -103,18 +103,18 @@ Und hier kann man den Hauptbereich mit dem Projektboard, nach der erfolgreichen 
 | **@soroush.tech/playwright-coverage**| 3.1.3|
 | **@vitest/coverage-v8**| 5.1.2|
 | **@vitest/ui**| 5.1.2|
-| **angular-eslint**| 22.8.0|
+| **angular-eslint**| 22.9.0|
 | **eslint**| 10.17.0|
 | **eslint-config-prettier**| 10.2.0|
 | **eslint-plugin-prettier**| 5.5.7|
 | **happy-dom**| 21.0.4|
 | **monocart-coverage-reports**| 3.3.2|
 | **prettier**| 3.10.3|
-| **stylelint**| 18.2.0|
+| **stylelint**| 18.3.0|
 | **stylelint-config-standard**| 41.1.0|
 | **stylelint-prettier**| 5.1.0|
 | **typescript**| 6.0.3|
-| **typescript-eslint**| 8.76.0|
+| **typescript-eslint**| 8.77.0|
 | **vitest**| 5.1.2|
 
 ### Zusätzliche Tools
