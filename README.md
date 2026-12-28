@@ -76,7 +76,7 @@ Und hier kann man den Hauptbereich mit dem Projektboard, nach der erfolgreichen 
 | Komponente (Normal)| Version|
 |:--------------------------------------|:---------|
 | **Node.js**| 26.15.1|
-| **pnpm**| 12.30.1|
+| **pnpm**| 12.31.0|
 | **@angular/common**| 22.3.4|
 | **@angular/compiler**| 22.3.4|
 | **@angular/core**| 22.3.4|
@@ -85,11 +85,11 @@ Und hier kann man den Hauptbereich mit dem Projektboard, nach der erfolgreichen 
 | **@angular/router**| 22.3.4|
 | **@ng-icons/bootstrap-icons**| 36.2.1|
 | **@ng-icons/core**| 36.2.1|
-| **@ng-select/ng-select**| 24.2.5|
+| **@ng-select/ng-select**| 24.2.7|
 | **@stomp/stompjs**| 7.5.0|
 | **ngxsmk-datepicker**| 3.0.9|
 | **rxjs**| 7.8.2|
-| **sweetalert2**| 11.26.29|
+| **sweetalert2**| 11.26.42|
 | **tslib**| 2.9.1|
 
 | Komponente (Dev)| Version|
