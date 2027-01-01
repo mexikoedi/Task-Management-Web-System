@@ -85,16 +85,16 @@ Und hier kann man den Hauptbereich mit dem Projektboard, nach der erfolgreichen 
 | **@angular/router**| 22.3.4|
 | **@ng-icons/bootstrap-icons**| 36.2.1|
 | **@ng-icons/core**| 36.2.1|
-| **@ng-select/ng-select**| 24.2.7|
+| **@ng-select/ng-select**| 24.2.9|
 | **@stomp/stompjs**| 7.5.0|
 | **ngxsmk-datepicker**| 3.0.9|
 | **rxjs**| 7.8.2|
-| **sweetalert2**| 11.26.42|
+| **sweetalert2**| 11.28.0|
 | **tslib**| 2.9.1|
 
 | Komponente (Dev)| Version|
 |:--------------------------------------|:--------|
-| **@angular-eslint/builder**| 22.9.0|
+| **@angular-eslint/builder**| 22.9.1|
 | **@angular/build**| 22.3.2|
 | **@angular/cli**| 22.3.2|
 | **@angular/compiler-cli**| 22.3.4|
@@ -103,18 +103,18 @@ Und hier kann man den Hauptbereich mit dem Projektboard, nach der erfolgreichen 
 | **@soroush.tech/playwright-coverage**| 3.1.3|
 | **@vitest/coverage-v8**| 5.1.2|
 | **@vitest/ui**| 5.1.2|
-| **angular-eslint**| 22.9.0|
+| **angular-eslint**| 22.9.1|
 | **eslint**| 10.17.0|
-| **eslint-config-prettier**| 10.2.0|
+| **eslint-config-prettier**| 10.3.0|
 | **eslint-plugin-prettier**| 5.5.7|
 | **happy-dom**| 21.0.4|
-| **monocart-coverage-reports**| 3.3.2|
+| **monocart-coverage-reports**| 3.3.3|
 | **prettier**| 3.10.3|
 | **stylelint**| 18.3.0|
 | **stylelint-config-standard**| 41.1.0|
 | **stylelint-prettier**| 5.1.0|
 | **typescript**| 6.0.3|
-| **typescript-eslint**| 8.77.0|
+| **typescript-eslint**| 8.79.0|
 | **vitest**| 5.1.2|
 
 ### Zusätzliche Tools
@@ -435,6 +435,6 @@ Danke an [Slifer808](https://steamcommunity.com/profiles/76561198347469960) für
 
 ---
 
-© 2026-2026 mexikoedi
+© 2026-2027 mexikoedi
 
 Alle Rechte vorbehalten.
