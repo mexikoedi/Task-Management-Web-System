@@ -222,8 +222,8 @@ importers:
         specifier: ^7.8.2
         version: 7.8.2
       sweetalert2:
-        specifier: ^11.26.42
-        version: 11.26.42
+        specifier: ^11.26.43
+        version: 11.26.43
       tslib:
         specifier: ^2.9.1
         version: 2.9.1
@@ -3050,8 +3050,8 @@ packages:
     resolution: {integrity: sha512-MpUEN2OodtUzxvKQl72cUF7RQ5EiHsGvSsVG0ia9c5RbWGL2CI4C7EpPS8UTBIplnlzZiNuV56w+FuNxy3ty2Q==}
     engines: {node: '>=10'}
 
-  sweetalert2@11.26.42:
-    resolution: {integrity: sha512-br9B5FpMMaRDZWWEq6eB22V7Dar6akkcqDGnXFvL1pO2B8M1RXh/K3hzwwQMjsDJnWDwkqc5JJnPY07Iy3qzxA==}
+  sweetalert2@11.26.43:
+    resolution: {integrity: sha512-Ukk/gASDS1n3QEUn5SPAu5gqxPFr/fPYRfrYSVEjOiP64lM2bEX0Mf+6pLYLLbaz7uhpc/axfLKMTs1w0UV91g==}
 
   sync-child-process@1.1.1:
     resolution: {integrity: sha512-54zMOnH5qgjdKW8SGpCx3daSP+v+TtTfOxgPdhUE3P0hytMMpknZfP67S4JeRcx5IQRWJERz6890yO4dkTywww==}
@@ -5783,7 +5783,7 @@ snapshots:
     dependencies:
       has-flag: 4.0.0
 
-  sweetalert2@11.26.42: {}
+  sweetalert2@11.26.43: {}
 
   sync-child-process@1.1.1:
     dependencies:
